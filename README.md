@@ -42,14 +42,20 @@ Ele trabalha usando a chaves criptográficas assimétricas, sendo que a **Chave 
 ![metamask-cryptowallet-browser-extension](./public/metamask-cryptowallet-browser-extension.png)
 
 
+<br>
+
 > [!NOTE]
 > A **Web 3.0** é conhecida como a próxima iteração na evolução da Internet, pois se a Web 1.0 era marcada pela conexão de recursos básicos online através da grande rede, e a Web 2.0 seria a evolução da grande rede revolvendo em torno das grandes empresas provedoras de recursos, a Web 3.0 já se apresentaria com uma arquitetura descentralizada e com a implementação de uma série de tecnologias disruptivas como, a Blockchain, a Inteligência Artificial e a Internet das Coisas (IoT).
 
+
+<br>
 
 Assim, continuando a preparação do ambiente de desenvolvimento, para preparar a máquina local para gerenciar uma rede simulada de blockchain será usada a ferramenta **Ganache**, que é definida como um ambiente local ou personalizado para uma rede blockchain Ethereum, usada por desenvolvedores para implementar e testar aplicações descentralizadas (também conhecidas como DApps), além de possibilitar o teste também de vários parâmetros para a rede descentralizada e para a transações das contas.
 
 ![ganache-local-blockchain-testing-environment-from-truffle](./public/ganache-local-blockchain-testing-environment-from-truffle.png) 
 
+
+<br>
 
 Nesse sentido, a ferrameta Ganache simula uma rede Ethereum privada que, entre outras coisas, permite a flexibilização do uso das transações, uma vez que permite a customização pelo desenvolvedor de importantes recursos da rede Ethereum como a validação dos blocos da blockchain e dos custos relacionados aos incentivos ou **gas** para a validação daqueles mesmos blocos.  
 
@@ -61,10 +67,14 @@ Observe que a ferramenta Ganache faz parte de uma plataforma de desenvolvimento 
 3. **Drizzle**: uma biblioteca front-end para a construção de interfaces
 
 
+<br>
+
 Na imagem abaixo, vemos como fazer a configuração da conexão do Metamask ao blockchain de teste local rodando com o Ganache:
 
 ![configurando-a-conexao-da-ferramenta-metamask-no-blockchain-local-de-teste-do-ganache](./public/configurando-a-conexao-da-ferramenta-metamask-no-blockchain-local-de-teste-do-ganache.png) 
 
+
+<br>
 
 Finalmente, o passo final como completar a integração do ambiente de desenvolvimento local com a IDE Remix online pode ser feito deretamente na plataforma da IDE, mais especificamente na aba de **Deploy & Run Transactions**, na caixa de texto **Environment**, onde podemos fazer a escolha de configuração para **Injected Provider - Metamask**, o que automaticamente integra e chama a interface do Metamask, como pode ser visto na imagem abaixo:
 
@@ -96,6 +106,8 @@ Assim, ao serem seguidos os padrões da **ERC-20** é possível serem atendidas 
 2. **Transferíveis**
 3. **De base monetária fixada**
 
+
+<br>
 
 Em termos técnicos, vemos que esse padrão apresenta também elementos diretivos para a programação dos tokens gerados através de **Getters**, **Setters**, **Funções** e **Eventos**, como podemos ver na criação da moeda customizada de teste **DIOCoin** pelo prof. Cassiano Peres:
 
@@ -182,6 +194,7 @@ contract DIOCoin is IERC20 {
 }
 ```
 
+<br>
 
 Assim, vemos no início do script acima a declaração da **interface** com a importação das instruções básicas do ERC-20, estas mesmas instruções que são então modeladas na segunda parte do script, na medida em que o smart contract que cria a moeda customizada é criada, como podemos ver na imagem abaixo em que o ambiente de desenvolvimento da Remix IDE registras as transações de:
 
@@ -193,8 +206,8 @@ Assim, vemos no início do script acima a declaração da **interface** com a im
 
 ![imagem-da-interacao-com-a-criptomoeda-criada-pela-ide-remix-online](./public/imagem-da-interacao-com-a-criptomoeda-criada-pela-ide-remix-online.png)
 
-<br>
 
+<br>
 
 E, a seguir, vemos na próxima imagem todo o ambiente de integração usado para o desenvolvimeto das transações blockchain com a rede Ethereum:
 
